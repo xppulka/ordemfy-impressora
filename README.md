@@ -28,7 +28,7 @@ O **Ordemfy PrintBridge** é um programa que fica aberto no computador e recebe 
 
 ## Parte 2: no celular
 
-1. Abra o aplicativo Ordemfy, vá em **Impressoras** e toque em **Impressora de documentos**.
+1. Abra o aplicativo Ordemfy, vá em **Impressoras** e toque em **Cupom e A4**.
 2. Em "Como imprimir", escolha **PrintBridge (PC na rede)** e toque em **Continuar**.
 3. Digite o **IP do computador** e a **Porta** que você anotou.
 4. Toque em **Testar conexão**. Deve aparecer "PrintBridge encontrado".
